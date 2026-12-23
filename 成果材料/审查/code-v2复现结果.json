@@ -1,0 +1,126 @@
+{
+  "count": 13,
+  "findings": [
+    {
+      "finding": "用户认领假设后归属仍未更新",
+      "reproduced": true,
+      "observed": {
+        "origin": "ai",
+        "owned": false
+      }
+    },
+    {
+      "finding": "同一类比的用户映射被去重丢弃",
+      "reproduced": true,
+      "observed": {
+        "mapping": "",
+        "origin": "ai",
+        "user_mapping": false
+      }
+    },
+    {
+      "finding": "关系变化被字符集合判为未变化",
+      "reproduced": true,
+      "observed": {
+        "old": "学生依赖AI，AI引导教师",
+        "new": "教师依赖AI，AI引导学生",
+        "shift": false
+      }
+    },
+    {
+      "finding": "同义改写被字符集合判为已重组",
+      "reproduced": true,
+      "observed": {
+        "old": "怎样提升学生独立思考能力",
+        "new": "如何增强学习者自主分析问题的本领",
+        "shift": true
+      }
+    },
+    {
+      "finding": "早期阶段透传方案且未强制保存分支",
+      "reproduced": true,
+      "observed": {
+        "stage": 1,
+        "reply": "完整方案：第一步搭建平台；第二步分配任务；第三步按以下清单实施。",
+        "branches": 0
+      }
+    },
+    {
+      "finding": "提前写入的字段可使后续阶段无需参与便达标",
+      "reproduced": true,
+      "observed": {
+        "stage4_complete": true,
+        "stage5_complete": true,
+        "engagement": {
+          "1": {
+            "turns": 1,
+            "chars": 8
+          }
+        }
+      }
+    },
+    {
+      "finding": "仅修改重组与验证字段时没有状态更新日志",
+      "reproduced": true,
+      "observed": {
+        "state_update_events": [],
+        "stored_reframe": "让用户通过自主训练掌握认知方法"
+      }
+    },
+    {
+      "finding": "Mock阶段2无法随用户认领而正常完成",
+      "reproduced": true,
+      "observed": {
+        "assumption": true,
+        "owned": false,
+        "challenged": true,
+        "engagement": true
+      }
+    },
+    {
+      "finding": "阶段5满足条件后完成按钮仍禁用",
+      "reproduced": true,
+      "observed": {
+        "complete": true,
+        "button_disabled": true,
+        "cards": 0,
+        "report": ""
+      }
+    },
+    {
+      "finding": "手动创建分支未计入分支数量",
+      "reproduced": true,
+      "observed": {
+        "actual_branches": 1,
+        "metric_branches": 0
+      }
+    },
+    {
+      "finding": "展开分支没有启动探索且摘要未进入记忆提示",
+      "reproduced": true,
+      "observed": {
+        "status": "exploring",
+        "new_messages": 0,
+        "pending": null,
+        "summary_in_prompt": false
+      }
+    },
+    {
+      "finding": "并入主线没有整合内容",
+      "reproduced": true,
+      "observed": {
+        "status": "merged",
+        "core_changed": false,
+        "solution_framework": "",
+        "relations": 0
+      }
+    },
+    {
+      "finding": "前后对比图不读取元素和关系",
+      "reproduced": true,
+      "observed": {
+        "graph_unchanged_after_relation_update": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[theme]
+base = "light"
+primaryColor = "#2854B8"
+backgroundColor = "#F4F8FF"
+secondaryBackgroundColor = "#EAF1FD"
+textColor = "#172E4B"
+
+[theme.sidebar]
+backgroundColor = "#F6F9FE"
+secondaryBackgroundColor = "#E8F0FD"
+
+[server]
+headless = true
+fileWatcherType = "poll"
+
+[browser]
+gatherUsageStats = false

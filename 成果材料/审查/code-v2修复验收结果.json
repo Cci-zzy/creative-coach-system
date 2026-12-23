@@ -1,0 +1,29 @@
+{
+  "date": "2026-10-22",
+  "app_version": "2.1.0",
+  "mode": "mock",
+  "pytest": {
+    "passed": 102,
+    "failed": 0,
+    "duration_seconds": 10.25,
+    "command": "MOCK_MODE=1 .venv/bin/python -m pytest tests -q"
+  },
+  "checks": {
+    "python_syntax": "passed",
+    "launch_script_syntax": "passed",
+    "dependency_consistency": "passed",
+    "csv_export": "passed",
+    "default_mock_exclusion": "passed",
+    "browser_input": "passed",
+    "browser_restore_after_server_restart": "passed",
+    "browser_explicit_confirmation_updates_progress": "passed"
+  },
+  "browser_evidence": "V2.1界面验收-用户认领.png",
+  "not_verified": [
+    "live_deepseek_behavior",
+    "human_creativity_outcomes",
+    "all_viewports_and_devices",
+    "multi_user_online_deployment"
+  ],
+  "historical_note": "code-v2复现结果.json 记录修复前的缺陷复现，不是本次验收状态。"
+}
